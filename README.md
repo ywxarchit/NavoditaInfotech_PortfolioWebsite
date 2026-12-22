@@ -63,27 +63,27 @@ This project demonstrates practical implementation of:
 ```text
 NavoditaInfotech_WebDevelopmentPortfolio/
 │
-├── 📄 index.html
-├── 🎨 style.css
-├── ⚡ script.js
-├── 📁 images/
+├── 📄 Index.html
+├── 🎨 Style.css
+├── ⚡ Script.js
+├── 📁 Images/
 ├── 📄 README.md
 └── 📄 .gitignore
 ```
 
 ### 📌 File Description
 
-**`index.html`**  
+**`Index.html`**  
 Contains the main structure and content of the portfolio website.
 
-**`style.css`**  
+**`Style.css`**  
 Handles website styling, typography, colors, layouts, and responsive design.
 
-**`script.js`**  
+**`Script.js`**  
 Provides interactive functionality and dynamic website behavior.
 
-**`images/`**  
-Stores images, icons, and other visual assets used throughout the website.
+**`Images/`**  
+Stores images.
 
 **`README.md`**  
 Contains the project documentation and setup instructions.
@@ -95,18 +95,18 @@ Contains the project documentation and setup instructions.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/ywxarchit/NavoditaInfotech_WebDevelopmentPortfolio.git
+git clone https://github.com/ywxarchit/NavoditaInfotech_PortfolioWebsite.git
 ```
 
 ### 2️⃣ Navigate to the Project
 
 ```bash
-cd NavoditaInfotech_WebDevelopmentPortfolio
+cd NavoditaInfotech_PortfolioWebsite
 ```
 
 ### 3️⃣ Open the Website
 
-Open the `index.html` file in your preferred web browser.
+Open the `Index.html` file in your preferred web browser.
 
 Alternatively, use the **Live Server** extension in Visual Studio Code.
 
@@ -116,7 +116,7 @@ Alternatively, use the **Live Server** extension in Visual Studio Code.
 
 **Organization:** Navodita Infotech  
 **Program:** Web Development Internship  
-**Project:** Personal Portfolio Website  
+**Project:** Portfolio Website  
 **Domain:** Web Development  
 
 This project was developed to gain practical experience in **HTML, CSS, JavaScript, responsive web design, and front-end development**.
